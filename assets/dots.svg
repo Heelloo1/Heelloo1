@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 64" width="600" height="64" role="img" aria-label="minimal wave animation">
+  <style><![CDATA[
+    .dot {
+      fill: #8b949e;
+      animation: bob 2.4s ease-in-out infinite;
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); opacity: 0.28; }
+      50% { transform: translateY(-12px); opacity: 0.95; }
+    }
+
+    .d0  { animation-delay: -0.00s; }
+    .d1  { animation-delay: -0.18s; }
+    .d2  { animation-delay: -0.36s; }
+    .d3  { animation-delay: -0.54s; }
+    .d4  { animation-delay: -0.72s; }
+    .d5  { animation-delay: -0.90s; }
+    .d6  { animation-delay: -1.08s; }
+    .d7  { animation-delay: -1.26s; }
+    .d8  { animation-delay: -1.44s; }
+    .d9  { animation-delay: -1.62s; }
+    .d10 { animation-delay: -1.80s; }
+    .d11 { animation-delay: -1.98s; }
+    .d12 { animation-delay: -2.16s; }
+  ]]></style>
+
+  <g transform="translate(180, 38)">
+    <circle class="dot d0"  cx="0"   cy="0" r="3.5" />
+    <circle class="dot d1"  cx="20"  cy="0" r="3.5" />
+    <circle class="dot d2"  cx="40"  cy="0" r="3.5" />
+    <circle class="dot d3"  cx="60"  cy="0" r="3.5" />
+    <circle class="dot d4"  cx="80"  cy="0" r="3.5" />
+    <circle class="dot d5"  cx="100" cy="0" r="3.5" />
+    <circle class="dot d6"  cx="120" cy="0" r="3.5" />
+    <circle class="dot d7"  cx="140" cy="0" r="3.5" />
+    <circle class="dot d8"  cx="160" cy="0" r="3.5" />
+    <circle class="dot d9"  cx="180" cy="0" r="3.5" />
+    <circle class="dot d10" cx="200" cy="0" r="3.5" />
+    <circle class="dot d11" cx="220" cy="0" r="3.5" />
+    <circle class="dot d12" cx="240" cy="0" r="3.5" />
+  </g>
+</svg>
